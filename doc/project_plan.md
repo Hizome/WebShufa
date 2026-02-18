@@ -32,7 +32,7 @@
 ## 3. 技术架构 (Technical Architecture)
 
 ### 3.1 前端技术栈 (Frontend Stack)
-*   **框架**： **Vue 3** + **Vite** (利用 Vue 3 的 Composition API 和高性能响应式系统)。
+*   **框架**： **React** + **Vite** (利用 React 丰富的生态和组件化能力)。
 *   **图形渲染**：
     *   **HTML5 Canvas**：核心绘图层，处理高频笔迹渲染。
     *   **SVG**：处理字帖轮廓和静态资源。
